@@ -1,0 +1,1 @@
+https://github.com/euh006/euh006.github.io/blob/main/index.md
